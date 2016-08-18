@@ -8,4 +8,4 @@ That's why in the Makefile you'll find the entries for the cross compiler on a d
 
 Moreover the cabling is not that easy as the cubieboard has no "raspberry PI" compatible GPIO rail so i had to wirecable the main pins (for ICE programming), so the 8bit bidirectional bus is not actually tested.
 
-
+[connection between cubieboard and icoboard](https://aventuri.github.io/img/cubieIcoboardCabling.jpg)
